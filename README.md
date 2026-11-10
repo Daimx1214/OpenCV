@@ -99,3 +99,7 @@ C:\Users\Daim Ali\OpenCV_Data\
 ## License
 
 This project is open source and available under the [MIT License](LICENSE).
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daim_Ali-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/daimx1214/)
