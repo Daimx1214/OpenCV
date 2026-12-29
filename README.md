@@ -67,7 +67,7 @@ OpenCV/
 ### Where is my data saved?
 All records, face images, and snapshots are saved under:
 ```
-C:\Users\Daim Ali\OpenCV_Data\
+%USERPROFILE%\OpenCV_Data\
 ├── Faces\          # Cropped face images
 ├── records.json    # All registered records
 └── records.csv     # Same data, Excel-friendly
@@ -96,10 +96,13 @@ C:\Users\Daim Ali\OpenCV_Data\
 
 ---
 
-## License
+## Author
 
-This project is open source and available under the [MIT License](LICENSE).
+**Daim Ali** — Full Stack Developer (.NET / React / Node.js)
 
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daim_Ali-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/daimx1214/)
+- Portfolio: https://daim-portfolio-wine.vercel.app
+- LinkedIn: https://www.linkedin.com/in/daimx1214
+- Fiverr: https://www.fiverr.com/daimx1214
+- Email: daimx1214@gmail.com
